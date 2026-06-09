@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Yash Vishwakarma 
 
-<!--
-**yashvish0722-debug/yashvish0722-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ TYBSc IT Student
 
-Here are some ideas to get you started:
+ Skills
+- Python
+- MySQL
+- Flask
+- HTML
+- CSS
+- JavaScript
+- Cybersecurity Basics
+- Power BI
+- MS - Excel
+- advanced excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Projects
+
+~ Face Emotion Detector + Music Suggestion
+A web application that detects user emotions using AI and recommends music based on detected emotions.
+
+~ Timetable Automation Tool for College
+A system that automatically generates and manages college timetables efficiently.
+
+ Currently Learning
+- Cybersecurity
+- Cloud Security
+- Network Security
+
+ Contact
+- Email: yashvish8369@gmail.com
+
+Interested in Python Development, Cybersecurity and Cloud Security
